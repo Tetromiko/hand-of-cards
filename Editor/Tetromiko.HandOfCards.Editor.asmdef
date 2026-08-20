@@ -1,0 +1,18 @@
+{
+  "name": "Tetromiko.HandOfCards.Editor",
+  "rootNamespace": "Tetromiko.HandOfCards.Editor",
+  "references": [
+    "Tetromiko.HandOfCards.Runtime"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
