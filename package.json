@@ -1,0 +1,17 @@
+{
+  "name": "com.tetromiko.hand-of-cards",
+  "version": "1.0.0",
+  "displayName": "Hand of Cards",
+  "description": "Deck building tools",
+  "unity": "6000.3",
+  "author": {
+    "name": "Tetromiko"
+  },
+  "samples": [
+    {
+      "displayName": "Demo",
+      "description": "Demonstration of basic mechanics",
+      "path": "Samples~/Demo"
+    }
+  ]
+}
